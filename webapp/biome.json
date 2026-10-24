@@ -43,7 +43,10 @@
 	},
 	"overrides": [
 		{
-			"includes": ["src/components/layout/HelpModal.tsx", "src/pages/BookmarkDetail.tsx"],
+			"includes": [
+				"src/components/layout/HelpModal.tsx",
+				"src/pages/BookmarkDetail.tsx"
+			],
 			"linter": {
 				"rules": {
 					"a11y": {
